@@ -2,7 +2,7 @@
 extends: default
 configuration:
   pageTitle: "Guilherme — Estudos"
-  pageTitleSuffix: " · Estudos"
+  pageTitleSuffix: ""
   locale: pt-BR
   baseUrl: guilock.github.io/estudos
   analytics: null

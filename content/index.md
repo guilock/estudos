@@ -1,22 +1,20 @@
 ---
-title: Guilherme — Estudos
-description: Redes, segurança da informação e faculdade — notas, resumos e roteiros de estudo.
+title: "Guilherme — Estudos"
+tags: [inicio]
 ---
 
 # Guilherme — Estudos
 
-> Redes, segurança da informação e faculdade — notas, resumos e roteiros de estudo.
+Base pública de conhecimento dos meus estudos em **redes** e **segurança da informação**: resumos, roteiros de perguntas e respostas e notas de laboratório. Material de estudo pessoal, em português, organizado por tema.
 
-Site em construção (protótipo em Quartz v5). As primeiras notas revisadas entram aqui em breve.
+## Faculdade — Gran (Segurança da Informação)
+- [[Gran-UA3-Novas-Tecnologias]] — resumo da UA3: IA e aprendizado de máquina, metaverso, NFT e blockchain, IoT, 5G, Smart Cities e cibersegurança
+- [[Roteiro-Gran-UA1-UA2]] — perguntas e respostas das UA1 (Mundo Digital) e UA2 (Cultura Maker e Inovação)
+- [[Roteiro-Gran-UA3]] — perguntas e respostas da UA3 (Novas Tecnologias)
 
-## O que vai aparecer por aqui
+## Segurança — conceitos e ferramentas
+- [[Sigma-e-Wazuh]] — Sigma como língua comum de regras de detecção e o papel do Wazuh como SIEM open source
+- [[Bug-Bounty-PortSwigger-e-Hacker101]] — rota de estudo de segurança web: PortSwigger Academy, Hacker101 e programas VDP
 
-- **Faculdade (Segurança da Informação):** resumos e roteiros de perguntas e respostas das unidades de aprendizagem.
-- **Redes:** fundamentos, protocolos e anotações de estudo.
-- **Segurança & SOC:** conceitos de SIEM, detecção (Sigma, Wazuh) e prática de segurança web.
-
-## Links públicos
-
-- [GitHub (@guilock)](https://github.com/guilock)
-- [Labs de Redes (Packet Tracer)](https://github.com/guilock/network-labs)
-- [Writeups de CTF](https://github.com/guilock/ctf-writeups)
+---
+*Site gerado a partir das minhas notas de estudo com o Quartz. Conteúdo em evolução, conforme avanço nos cursos.*
