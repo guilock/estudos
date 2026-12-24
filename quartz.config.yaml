@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+extends: default
+configuration:
+  pageTitle: "Guilherme — Estudos"
+  pageTitleSuffix: " · Estudos"
+  locale: pt-BR
+  baseUrl: guilock.github.io/estudos
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+  theme:
+    fontOrigin: googleFonts
+    cdnCaching: true
+    typography:
+      header: Schibsted Grotesk
+      body: Source Sans Pro
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#faf9fc"
+        lightgray: "#e5e0ee"
+        gray: "#6e687a"
+        darkgray: "#3e3748"
+        dark: "#1f1926"
+        secondary: "#6d28d9"
+        tertiary: "#8b5cf6"
+        highlight: rgba(109, 40, 217, 0.12)
+        textHighlight: "#ddd6feaa"
+      darkMode:
+        light: "#121016"
+        lightgray: "#2d2638"
+        gray: "#8a8298"
+        darkgray: "#d6d1de"
+        dark: "#f2eff7"
+        secondary: "#a78bfa"
+        tertiary: "#c4b5fd"
+        highlight: rgba(167, 139, 250, 0.15)
+        textHighlight: "#6d28d988"
+plugins:
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        GitHub: https://github.com/guilock
+        Labs de Redes: https://github.com/guilock/network-labs
+        Writeups CTF: https://github.com/guilock/ctf-writeups
+    layout:
+      position: footer
+      priority: 50
