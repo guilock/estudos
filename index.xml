@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Guilherme — Estudos</title>
+      <link>https://guilock.github.io/estudos</link>
+      <description>Últimas 10 notas on Guilherme — Estudos</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Guilherme — Estudos</title>
+    <link>https://guilock.github.io/estudos/</link>
+    <guid>https://guilock.github.io/estudos/</guid>
+    <description><![CDATA[ Redes, segurança da informação e faculdade — notas, resumos e roteiros de estudo. ]]></description>
+    <pubDate>Thu, 24 Dec 2026 10:25:46 GMT</pubDate>
+  </item><item>
+    <title>Sumário de Tags</title>
+    <link>https://guilock.github.io/estudos/tags/</link>
+    <guid>https://guilock.github.io/estudos/tags/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Thu, 24 Dec 2026 10:29:57 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
