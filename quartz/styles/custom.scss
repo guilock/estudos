@@ -34,3 +34,12 @@ article p:has(> img[src*="img.shields.io"]) {
 article img[src*="img.shields.io"] {
   margin: 0;
 }
+
+// Limita tamanho de badges oficiais do Credly dentro dos callouts
+article img[src*="images.credly.com"] {
+  max-width: 220px;
+  height: auto;
+  display: block;
+  margin: 0.5rem 0;
+  border-radius: 12px;
+}
