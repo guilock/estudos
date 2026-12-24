@@ -9,7 +9,7 @@ tags: [redes, cisco, networking-basics, packet-tracer]
 > Curso **Networking Basics** da ==Cisco Networking Academy==: fundamentos de redes de computadores — como os dispositivos se conectam, como os dados trafegam (==TCP/IP==), endereçamento ==IPv4 e IPv6==, protocolos e configuração prática no simulador **Packet Tracer**. **Concluído em dez/2026**, com certificado e badge público verificável.
 
 > [!success] Credencial verificável
-> **Networking Basics — Cisco Networking Academy** · concluído em **23/12/2026** · Exame final **76/100** · média do curso **82%** · [Badge público no Credly](https://www.credly.com/badges/828bd638-7892-4e87-a39b-2788e592cc19)
+> **Networking Basics — Cisco Networking Academy** · **concluído e aprovado** em **23/12/2026** · [Badge público no Credly](https://www.credly.com/badges/828bd638-7892-4e87-a39b-2788e592cc19)
 
 ## 🗺️ O caminho do curso
 

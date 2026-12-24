@@ -5,8 +5,6 @@ tags: [inicio]
 
 ![Banner — Guilherme, estudos de redes e segurança](banner.png)
 
-# Guilherme — Estudos
-
 Base pública de conhecimento dos meus estudos em **redes** e **segurança da informação**: resumos, roteiros de perguntas e respostas e notas de laboratório. Em português, organizado por tema — feito pra ser **escaneável em segundos** e aprofundável quando quiser.
 
 ## 🎯 O que eu já sei fazer
@@ -17,7 +15,6 @@ Base pública de conhecimento dos meus estudos em **redes** e **segurança da in
 ![Wazuh e Sigma — detecção](https://img.shields.io/badge/SIEM-Wazuh%20%C2%B7%20Sigma-5b21b6?style=for-the-badge)
 ![Burp Suite — segurança web](https://img.shields.io/badge/Web-Burp%20Suite%20%C2%B7%20PortSwigger-7b2ff7?style=for-the-badge)
 ![TryHackMe — trilhas práticas](https://img.shields.io/badge/TryHackMe-SOC%20%C2%B7%20Pentest-5b21b6?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-laborat%C3%B3rio%20pr%C3%A1tico-7b2ff7?style=for-the-badge)
 
 > [!success] Credencial verificável
 > **Cisco Networking Basics** — concluído em dez/2026, badge público no [Credly](https://www.credly.com/badges/828bd638-7892-4e87-a39b-2788e592cc19). Código e laboratórios no [GitHub](https://github.com/Guilock).
@@ -26,7 +23,8 @@ Base pública de conhecimento dos meus estudos em **redes** e **segurança da in
 
 ```mermaid
 flowchart TD
-    H["Guilherme — Estudos"] --> R["🌐 Redes"]
+    H["Guilherme — Estudos"] --> B["🏅 Badges e conquistas"]
+    H --> R["🌐 Redes"]
     H --> G["🎓 Faculdade (Gran)"]
     H --> S["🛡️ Segurança — conceitos, ferramentas e prática"]
     R --> R1["Cisco Networking Basics"]
@@ -37,6 +35,9 @@ flowchart TD
     S --> S2["Bug Bounty — PortSwigger e Hacker101"]
     S --> S3["TryHackMe — trilhas SOC e Pentest"]
 ```
+
+> [!note] 🏅 Badges e conquistas
+> - [[Badges-e-Conquistas]] — todas as minhas badges num lugar só: a credencial da Cisco (verificável no Credly) e as 25 badges do TryHackMe
 
 > [!note] 🌐 Redes
 > - [[Cisco-Networking-Basics]] — curso Networking Basics da Cisco concluído: fundamentos, endereçamento IP, protocolos e laboratórios no Packet Tracer
