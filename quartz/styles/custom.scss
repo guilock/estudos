@@ -23,3 +23,14 @@ article img[alt^="Banner"] {
   border-radius: 12px;
   box-shadow: 0 8px 28px rgba(109, 40, 217, 0.14);
 }
+
+// Alinha badges shields.io lado a lado com espaçamento compacto
+article p:has(> img[src*="img.shields.io"]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+}
+article img[src*="img.shields.io"] {
+  margin: 0;
+}
