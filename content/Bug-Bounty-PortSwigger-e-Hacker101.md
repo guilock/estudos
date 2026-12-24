@@ -5,42 +5,62 @@ tags: [bug-bounty, portswigger, hacker101, seguranca-web]
 
 # 🕷️ Bug Bounty — PortSwigger Academy & Hacker101
 
-## 🗺️ Rota: Classe-Antes-da-Flag
-O método de estudo: para cada classe de vulnerabilidade, primeiro a teoria e os labs da classe; só depois as flags de CTF daquela classe.
+> [!abstract] Em 20 segundos
+> Treino prático de **segurança web** em laboratórios autorizados: ==PortSwigger Academy== (a escola do Burp Suite) e ==Hacker101== (CTF da HackerOne). Método: **uma classe de vulnerabilidade por vez** — teoria e labs primeiro, flags de CTF depois.
+
+## 📊 Progresso
 
 ```
-Fase 1 — PortSwigger Authentication → flag de cookie (Postbook)
-Fase 2 — PortSwigger Access Control (labs restantes) → flags de deleção e post oculto
-Fase 3 — PortSwigger SQL Injection + writeup da classe
-Fase 4 — Primeiro programa VDP sem recompensa (leitura de escopo primeiro)
+PortSwigger — total        15/279 labs
+Access Control   ██████████░░░  10/13
+Authentication   ████░░░░░░░░░   5/14
+Hacker101        37 pontos · Postbook 4/7 flags
+```
+
+## 🗺️ Rota: Classe-Antes-da-Flag
+
+```mermaid
+flowchart LR
+    F1["Fase 1<br/>PortSwigger Authentication<br/>→ flag de cookie (Postbook)"] --> F2["Fase 2<br/>Access Control (labs restantes)<br/>→ flags de deleção e post oculto"]
+    F2 --> F3["Fase 3<br/>PortSwigger SQL Injection<br/>+ writeup da classe"]
+    F3 --> F4["Fase 4<br/>1º programa VDP<br/>leitura de escopo primeiro"]
 ```
 
 ## PortSwigger Web Security Academy
-- **Progresso:** **15/279 labs**
-  - **Access Control:** **10/13**
-  - **Authentication:** **5/14**
 - **Lições técnicas já consolidadas:**
-  - *Lab de timing:* senha fixa longa; Burp Pitchfork com `X-Forwarded-For` rotativo (cuidado com o typo `X-Forward-For`); enumeração e brute-force precisam rodar na **mesma instância**; no `ffuf -fr`, escapar o ponto final `.` (regex).
-  - *Lab de bloqueio por IP:* 1 login válido reseta o contador a cada 2 falhas; Burp Pitchfork com listas pré-alinhadas.
-  - *Lab de bloqueio de conta:* repetir o usuário 5× para detectar a mensagem de bloqueio; a senha correta se distingue pelo **corpo da resposta** (nem erro genérico nem mensagem de bloqueio), todos com status 200. O Burp Community limita a concorrência (paralelismo = `ffuf -t` baixo ou Turbo Intruder).
+
+| Lab | Técnica que ficou |
+|---|---|
+| Timing | Senha fixa longa + Burp Pitchfork com `X-Forwarded-For` rotativo; enumeração e brute-force na **mesma instância**; no `ffuf -fr`, escapar o `.` final (regex) |
+| Bloqueio por IP | 1 login válido reseta o contador a cada 2 falhas; Pitchfork com listas pré-alinhadas |
+| Bloqueio de conta | Repetir o usuário 5× revela a mensagem de bloqueio; a senha certa se distingue pelo **corpo da resposta** (todos status 200); Burp Community limita concorrência (`ffuf -t` baixo ou Turbo Intruder) |
 
 ## Hacker101 CTF (37 pontos)
-- "A little something to get you started": **1/1**
-- Micro-CMS v1: **4/4**
-- Micro-CMS v2: **1/3** (em progresso)
-- **Petshop Pro:** **3/3** (concluído)
-- **Postbook:** **4/7** (em andamento)
-- *Regra:* nunca publicar valores reais de flags em writeups.
+
+| Desafio | Progresso |
+|---|---|
+| A little something to get you started | ✅ 1/1 |
+| Micro-CMS v1 | ✅ 4/4 |
+| Micro-CMS v2 | 🔄 1/3 |
+| Petshop Pro | ✅ 3/3 |
+| Postbook | 🔄 4/7 |
+
+> [!warning] Regra dos writeups
+> Nunca publicar valores reais de flags — só o raciocínio e a técnica.
 
 ## Programas VDP no radar (após o Hacker101)
-1. **Epic Games** (HackerOne, programa VDP): conta de teste identificada, header de pesquisa, 1 achado por relatório.
-2. **Lexxen** (Brasil, safe harbor, relatórios em PT).
-3. **Cornelsen** (Intigriti).
 
-**Regras de ouro em VDP:** somente dentro do escopo · exploração mínima · contas próprias de teste · zero divulgação antes da correção + autorização · sem DoS, brute-force contra alvos reais, spam, phishing ou engenharia social · 1 bug reproduzível por relatório.
+| Programa | Plataforma | Observação |
+|---|---|---|
+| **Epic Games** | HackerOne | Conta de teste identificada, header de pesquisa, 1 achado por relatório |
+| **Lexxen** | Próprio (Brasil) | Safe harbor, relatórios em PT |
+| **Cornelsen** | Intigriti | — |
+
+> [!important] Regras de ouro em VDP
+> Somente dentro do escopo · exploração mínima · contas próprias de teste · zero divulgação antes da correção + autorização · sem DoS, brute-force contra alvos reais, spam, phishing ou engenharia social · 1 bug reproduzível por relatório.
 
 ## Ambiente de laboratório (Linux)
-- Ferramentas: Burp Suite, nmap, ffuf, gobuster, John, GTFOBins, Wireshark, Hydra, Cisco Packet Tracer.
+- **Ferramentas:** Burp Suite, nmap, ffuf, gobuster, John, GTFOBins, Wireshark, Hydra, Cisco Packet Tracer.
 - **Wordlists (SecLists, `/usr/share/seclists/`):**
   - 10k: `Passwords/Common-Credentials/10k-most-common.txt`
   - 1M: `Passwords/Common-Credentials/10-million-password-list-top-1000000.txt`

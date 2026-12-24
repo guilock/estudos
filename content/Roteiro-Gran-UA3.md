@@ -7,6 +7,19 @@ tags: [gran, faculdade, roteiro]
 
 Base: material oficial das aulas da UA3 (resumo e transcrição da Gran), extraído em 23/12/2026 — mesmo material dos decks de Anki da UA3 (58 cards).
 
+> [!tip] Como usar este roteiro
+> 58 perguntas e respostas da **UA3 (Novas Tecnologias)**: ==IA==, ==blockchain==, ==IoT/5G==, ==Smart Cities== e o futuro das profissões.
+> Método: lê a pergunta, tenta responder em voz alta e só depois confere a resposta.
+
+```mermaid
+flowchart LR
+    A["Aula 1<br/>IA e Metaverso"] --> B["Aula 2<br/>LGPD · NFT · Blockchain"]
+    B --> C["Aula 3<br/>IoT e 5G"]
+    C --> D["Aula 4<br/>Smart Cities"]
+    D --> E["Aula 5<br/>Futuro"]
+```
+
+
 ## Aula 1 — Inteligência Artificial, Aprendizado de Máquina, Realidade Virtual, Realidade Aumentada e o Metaverso
 
 **1. O que marca a Quarta Revolução Industrial?**

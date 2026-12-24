@@ -7,6 +7,16 @@ tags: [gran, faculdade, roteiro]
 ## UA1 · Mundo Digital + UA2 · Cultura Maker e Inovação
 
 Base: material oficial das aulas (transcrições e PDFs da Gran), o mesmo usado nos decks de Anki.
+
+> [!tip] Como usar este roteiro
+> 119 perguntas e respostas das **UA1 (Mundo Digital)** e **UA2 (Cultura Maker e Inovação)** da Gran — incluindo a parte de ==cibersegurança e letramento digital== da aula 4 da UA1.
+> Método: lê a pergunta, tenta responder em voz alta e só depois confere a resposta.
+
+```mermaid
+flowchart LR
+    U1["UA1 · Mundo Digital<br/>letramento, segurança, maker"] --> U2["UA2 · Cultura Maker<br/>e Inovação"]
+```
+
 UA2 aula 5 ("Desenvolvimento do profissional fazedor") ficou de fora — a aula ainda não foi concluída.
 Na UA1, a parte de cibersegurança aparece dentro do letramento digital (práticas de segurança e dimensão ética) — está destacada na Aula 4.
 

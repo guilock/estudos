@@ -7,8 +7,27 @@ tags: [gran, faculdade, resumo]
 
 Disciplina **Carreira e Futuro** (Gran Faculdade, Segurança da Informação). UA concluída em **23/12/2026**. Professor: Thiago Simões de Almeida. Roteiro completo de perguntas: [[Roteiro-Gran-UA3]] (58 perguntas). Material de revisão: [[Roteiro-Gran-UA3]] (58 perguntas) e flashcards da unidade.
 
+> [!abstract] Em 20 segundos
+> A UA3 é o **mapa das tecnologias novas**: ==IA e aprendizado de máquina==, ==metaverso==, ==NFT e blockchain==, ==IoT e 5G==, ==cidades inteligentes== — e o que muda no **trabalho e nas profissões**. Quem entende esse mapa enxerga onde a segurança da informação entra em cada tecnologia.
+
+```mermaid
+flowchart LR
+    A["Aula 1<br/>IA · ML · RV/RA · Metaverso"] --> B["Aula 2<br/>Direito autoral · LGPD<br/>NFT · Blockchain · Cibersegurança"]
+    B --> C["Aula 3<br/>IoT e 5G"]
+    C --> D["Aula 4<br/>Smart Cities"]
+    D --> E["Aula 5<br/>Futuro e profissões"]
+```
+
+| Aula | Tema | Conceito-chave |
+|---|---|---|
+| 1 | IA, ML, RV, RA e Metaverso | IA fraca × IA forte; nuvem e Big Data como base |
+| 2 | Direito autoral, LGPD, NFT, Blockchain | Direitos morais × patrimoniais; token ≠ direito autoral |
+| 3 | IoT e 5G | 5G (10 Gbps, ~1 ms) é o que permite IoT em escala |
+| 4 | Smart Cities | Tecnologia a serviço de mobilidade, energia e serviços |
+| 5 | Futuro e profissões | Novas funções nascem da convergência das tecnologias |
+
 ## A ideia central
-A Quarta Revolução Industrial é a convergência de tecnologias exponenciais — nuvem, Big Data, IoT, IA, realidade virtual/aumentada, metaverso, blockchain e cibersegurança — que se combinam e transformam trabalho, economia e sociedade. Entender o mapa dessas tecnologias (o que são, para que servem, que profissões criam) é o objetivo da unidade.
+A Quarta Revolução Industrial é a convergência de tecnologias exponenciais — ==nuvem==, ==Big Data==, ==IoT==, ==IA==, realidade virtual/aumentada, ==metaverso==, ==blockchain== e ==cibersegurança== — que se combinam e transformam trabalho, economia e sociedade. Entender o mapa dessas tecnologias (o que são, para que servem, que profissões criam) é o objetivo da unidade.
 
 ## Aula 1 — IA, Aprendizado de Máquina, RV, RA e Metaverso
 - **Nuvem:** armazenar/processar remotamente, sob demanda, sem infraestrutura local — pilar das demais tecnologias.
