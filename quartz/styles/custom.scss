@@ -43,3 +43,43 @@ article img[src*="images.credly.com"] {
   margin: 0.5rem 0;
   border-radius: 12px;
 }
+
+// Grade visual das badges do TryHackMe
+.thm-badge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+  gap: 0.85rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.thm-badge-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0.85rem 0.65rem;
+  border-radius: 12px;
+  border: 1px solid var(--lightgray);
+  background: color-mix(in srgb, var(--light) 80%, transparent);
+  margin: 0;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.thm-badge-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--secondary);
+}
+
+.thm-badge-card img {
+  width: 78px;
+  height: 78px;
+  object-fit: contain;
+  margin: 0 0 0.5rem;
+}
+
+.thm-badge-card figcaption {
+  font-size: 0.82rem;
+  line-height: 1.25;
+  color: var(--darkgray);
+  font-weight: 600;
+}
